@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | TechNova</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet"><link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header"><nav class="nav container"><a class="logo" href="../index.html"><span>Tech</span>Nova<span class="logo-dot">.</span></a><button class="menu-toggle" aria-label="Menyuni ochish" aria-expanded="false">☰</button><div class="nav-links"><a href="../index.html">Home</a><a class="active" href="products.html">Products</a><a href="contact.html">Contact Us</a></div><a class="nav-cta" href="contact.html">Bog‘lanish <span>↗</span></a></nav></header>
+  <main class="container page-main">
+    <section class="page-hero" data-aos="fade-up"><p class="eyebrow">TECHNOVA KATALOGI</p><h1>Bizning <span>mahsulotlar</span></h1><p>O‘zingizga kerakli texnikani toping. Mahsulotlar DummyJSON API orqali yuklanadi.</p></section>
+    <section class="catalog-toolbar" data-aos="fade-up"><div class="search-wrap"><span>⌕</span><input id="product-search" type="search" placeholder="Mahsulot qidirish..." aria-label="Mahsulot qidirish"></div><select id="category-filter" aria-label="Kategoriya"><option value="all">Barcha kategoriyalar</option></select><select id="sort-filter" aria-label="Saralash"><option value="default">Saralash: standart</option><option value="low-high">Narx: arzondan qimmatga</option><option value="high-low">Narx: qimmatdan arzonga</option><option value="rating">Reyting bo‘yicha</option></select></section>
+    <p class="results-count" id="results-count">Mahsulotlar yuklanmoqda...</p>
+    <section class="product-grid" id="products-grid"><div class="loading-state">Mahsulotlar yuklanmoqda...</div></section>
+    <div class="pagination"><button class="btn btn-ghost" id="load-more" type="button">Yana yuklash ↓</button></div>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><a class="logo" href="../index.html"><span>Tech</span>Nova<span class="logo-dot">.</span></a><p>© 2026 TechNova. Barcha huquqlar himoyalangan.</p><div><a href="../index.html">Home</a><a href="contact.html">Contact</a></div></div></footer>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script><script src="../js/main.js"></script><script src="../js/products.js"></script>
+</body>
+</html>
